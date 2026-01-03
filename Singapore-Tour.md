@@ -21,8 +21,7 @@
 گشت‌های شهری برنامه‌ریزی‌شده
 
 خدمات تشریفات فرودگاهی (CIP)
-[سنگاپور](https://donyagardi.com/wp-content/uploads/elementor/thumbs/SIN.09.24.gettyimages-2090574157-2048x2048-1-r4qm386d4vu5oxegnhax4rc0z6k86on5xlng9500qs.webp)
-
+![سنگاپور](https://donyagardi.com/wp-content/uploads/elementor/thumbs/SIN.09.24.gettyimages-2090574157-2048x2048-1-r4qm386d4vu5oxegnhax4rc0z6k86on5xlng9500qs.webp)
 ## قیمت تور سنگاپور
 
 قیمت تور سنگاپور نوروز ۱۴۰۵ برای تور ترکیبی ۱۳ روزه مالزی، سنگاپور و تایلند، از ۲۷۹۰ دلار + هزینه پرواز به‌ازای هر نفر آغاز می‌شود.
